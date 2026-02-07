@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakti - PRO FOOTBALL</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Montserrat',sans-serif; }
+        body { background:#002147; display:flex; align-items:center; justify-content:center; height:100vh; color:white; }
+        .contact-card { background:rgba(255,255,255,0.05); backdrop-filter:blur(10px); padding:50px; border-radius:30px; border:1px solid rgba(255,255,255,0.1); width:500px; text-align:center; }
+        input, textarea { width:100%; padding:15px; margin:10px 0; border-radius:10px; border:none; background:rgba(255,255,255,0.1); color:white; outline:none; }
+        .send-btn { background:#d4af37; color:#002147; padding:15px; width:100%; border:none; border-radius:10px; font-weight:900; cursor:pointer; margin-top:10px; }
+        .send-btn:hover { background:white; }
+    </style>
+</head>
+<body>
+    <div class="contact-card">
+        <img src="logo.png" style="height:80px; margin-bottom:20px;">
+        <h2>NA KONTAKTONI</h2>
+        <p style="margin-bottom:20px; color:#ccc;">Keni pyetje? Jemi këtu për ju.</p>
+        <form>
+            <input type="text" placeholder="Emri juaj">
+            <input type="email" placeholder="Email Adresa">
+            <textarea placeholder="Mesazhi juaj" rows="4"></textarea>
+            <button class="send-btn">DËRGO MESAZHIN</button>
+        </form>
+        <br><a href="index.html" style="color:#d4af37; text-decoration:none; font-size:12px;">← KTHEHU</a>
+    </div>
+</body>
+</html>

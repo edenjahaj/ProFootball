@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <title>Regjistrimi - PRO FOOTBALL</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        
+        body { 
+            background: linear-gradient(135deg, #002147 0%, #001021 100%); 
+            height: 100vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            overflow: hidden;
+        }
+
+        /* FORMA MODERNE */
+        .reg-container {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            padding: 50px;
+            border-radius: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            width: 500px;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+            animation: slideUp 1s ease;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .reg-logo { width: 100px; margin-bottom: 20px; }
+
+        h2 { color: #d4af37; font-weight: 900; font-size: 28px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px; }
+        p { color: #ccc; font-size: 14px; margin-bottom: 30px; }
+
+        /* INPUTS */
+        .input-group { position: relative; margin-bottom: 15px; }
+        input, select {
+            width: 100%;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            color: white;
+            font-size: 15px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus, select:focus {
+            border-color: #d4af37;
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+        }
+
+        option { background: #002147; color: white; }
+
+        /* BUTONI GOLD */
+        .reg-btn {
+            width: 100%;
+            padding: 18px;
+            background: #d4af37;
+            color: #002147;
+            border: none;
+            border-radius: 15px;
+            font-weight: 900;
+            font-size: 16px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: 0.4s;
+            margin-top: 15px;
+        }
+
+        .reg-btn:hover {
+            background: white;
+            transform: scale(1.03);
+            box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2);
+        }
+
+        .back-home {
+            display: inline-block;
+            margin-top: 25px;
+            color: #888;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .back-home:hover { color: #d4af37; }
+
+    </style>
+</head>
+<body>
+
+    <div class="reg-container">
+        <img src="logo.png" class="reg-logo" alt="PRO FOOTBALL">
+        
+        <h2>Bëhu pjesë e jona</h2>
+        <p>Plotëso aplikimin për t'u bërë lojtari ynë i radhës</p>
+
+        <form>
+            <div class="input-group">
+                <input type="text" placeholder="Emri dhe Mbiemri" required>
+            </div>
+            <div class="input-group">
+                <input type="email" placeholder="Email Adresa" required>
+            </div>
+            <div class="input-group">
+                <input type="date" placeholder="Data e Lindjes" required>
+            </div>
+            <div class="input-group">
+                <select required>
+                    <option value="" disabled selected>Zgjidh Pozicionin</option>
+                    <option>Portier</option>
+                    <option>Mbrojtës</option>
+                    <option>Mesfushor</option>
+                    <option>Sulmues</option>
+                </select>
+            </div>
+            <button type="submit" class="reg-btn">DËRGO APLIKIMIN</button>
+        </form>
+
+        <a href="index.html" class="back-home">← Kthehu te Ballina</a>
+    </div>
+
+</body>
+</html>
